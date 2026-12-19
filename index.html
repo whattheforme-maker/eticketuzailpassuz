@@ -3,16 +3,584 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chipta - Temir Yo‘l</title>
-    <link rel="icon" type="image/png" href="./favicon.png?v=3" />
-    <link rel="stylesheet" href="./styles.css" />
+    <title>O‘zbekiston temir yo‘llari</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="data:image/png;base64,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"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      :root {
+        --teal: #05a7a4;
+        --ink: #333537;
+        --muted: #b1b1b1;
+        --line: #d4d4d4;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+      }
+
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-items: start center;
+        background: #f2f2f1;
+        color: var(--ink);
+        font-family: Arial, "Helvetica Neue", sans-serif;
+      }
+
+      .ticket-shell {
+        width: 640px;
+        height: 591px;
+        margin-top: 0;
+        padding: 14px 38px 12px;
+        background: #fff;
+        border: 1px solid #dfdfdf;
+        border-radius: 4px 4px 10px 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+      }
+
+      .topbar {
+        height: 38px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        border-bottom: 1px solid #e0e0e0;
+        padding: 0 3px 7px 1px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+      }
+      .brand-mark {
+        width: 32px;
+        height: 36px;
+        margin-right: 4px;
+      }
+      .brand-mark img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .brand-copy {
+        display: flex;
+        flex-direction: column;
+        padding-top: 2px;
+        line-height: 1.05;
+      }
+      .brand-copy strong {
+        font-size: 8.5px;
+        letter-spacing: -0.15px;
+        color: #3d4652;
+      }
+      .brand-copy span {
+        font-size: 8px;
+        color: #777;
+        margin-top: 2px;
+      }
+
+      .phone {
+        display: flex;
+        align-items: baseline;
+        gap: 7px;
+        padding-top: 7px;
+        color: #aaa;
+      }
+      .phone span {
+        font-size: 10.5px;
+      }
+      .phone b {
+        color: #777;
+        font-size: 15.5px;
+        font-weight: 700;
+      }
+
+      .ticket-layout {
+        height: 362px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 160px;
+        gap: 16px;
+        margin: 9px 0 0;
+      }
+
+      .ticket-card {
+        min-width: 0;
+        height: 100%;
+        border: 1px solid #dedede;
+        border-radius: 8px;
+        background: #fff;
+        padding: 11px 14px 0;
+      }
+
+      .ticket-meta {
+        height: 18px;
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        color: #9f9f9f;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .ticket-meta .train-label {
+        height: 18px;
+        display: inline-flex;
+        align-items: center;
+        padding: 0 5px;
+        border-radius: 3px;
+        background: #e9cb87;
+        color: #fff;
+        font-size: 12px;
+        line-height: 1;
+      }
+      .ticket-meta .route-label {
+        margin-left: 2px;
+        word-spacing: 2px;
+      }
+      .route-label i {
+        color: #aeb0b0;
+        font-size: 15px;
+        font-style: normal;
+        margin: 0 3px;
+      }
+
+      .journey {
+        height: 88px;
+        display: grid;
+        grid-template-columns: 88px minmax(0, 1fr) 95px;
+        align-items: start;
+        margin-top: 8px;
+      }
+      .station {
+        display: flex;
+        flex-direction: column;
+      }
+      .station small {
+        color: #6f6f6f;
+        font-size: 10.5px;
+        line-height: 14px;
+      }
+      .station strong {
+        font-size: 18px;
+        line-height: 22px;
+      }
+      .station b {
+        font-size: 17px;
+        line-height: 19px;
+      }
+      .departure {
+        padding-top: 1px;
+      }
+      .arrival {
+        padding: 0 0 0 5px;
+      }
+      .arrival small {
+        height: 16px;
+      }
+      .arrival strong {
+        line-height: 22px;
+      }
+      .arrival b {
+        margin-top: 1px;
+      }
+
+      .timeline {
+        position: relative;
+        height: 66px;
+        padding-top: 20px;
+      }
+      .dot {
+        position: absolute;
+        top: 29px;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #c7c7c7;
+      }
+      .dot.left {
+        left: 0;
+      }
+      .dot.right {
+        right: 0;
+      }
+      .track {
+        position: relative;
+        width: 100%;
+        height: 20px;
+      }
+      .track-line {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 12px;
+        border-top: 1.5px dashed #cfcfcf;
+      }
+      .time-start {
+        position: absolute;
+        left: 50%;
+        top: 5px;
+        transform: translateX(-50%);
+        color: #aaa;
+        font-size: 11px;
+        background: #fff;
+        z-index: 2;
+        padding: 0 4px;
+      }
+      .arrow {
+        position: absolute;
+        right: -2px;
+        top: 5px;
+        color: #aaa;
+        font-size: 18px;
+        line-height: 14px;
+      }
+
+      .wagon-row {
+        height: 38px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        border-top: 1px dashed #eee;
+        padding-top: 7px;
+        font-size: 14px;
+      }
+      .wagon-row div:first-child {
+        display: flex;
+        align-items: center;
+      }
+      .wagon-row span {
+        color: #aaa;
+        margin-right: 7px;
+      }
+      .wagon-row strong {
+        font-size: 14.5px;
+      }
+      .wagon-row i {
+        margin: 0 7px;
+        font-style: normal;
+        color: #777;
+      }
+
+      .passenger {
+        height: 69px;
+        display: flex;
+        flex-direction: column;
+        border-top: 1px solid #eee;
+        padding-top: 12px;
+      }
+      .passenger strong {
+        font-size: 14.5px;
+        line-height: 17px;
+      }
+      .passenger span {
+        color: #555;
+        font-size: 11.5px;
+        line-height: 16px;
+      }
+
+      .ticket-side {
+        min-width: 0;
+      }
+      .status-ok {
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: #e8f8ee;
+        border-radius: 8px;
+      }
+      .check-icon {
+        width: 64px;
+        height: 64px;
+        display: block;
+      }
+      .status-label {
+        color: #219653;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .qr-wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 12px;
+      }
+      .qr-wrap img {
+        display: block;
+        width: 88px;
+        height: 88px;
+        background: #fff;
+      }
+      .qr-wrap span {
+        margin-top: 4px;
+        color: #bbb;
+        font-size: 9.5px;
+      }
+
+      .price-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: flex-end;
+        gap: 6px;
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px dashed #eee;
+      }
+      .price-row span {
+        color: #aaa;
+        font-size: 11.5px;
+      }
+      .price-row strong {
+        color: #555;
+        font-size: 15.5px;
+      }
+
+      .socials {
+        display: flex;
+        gap: 8px;
+        height: 34px;
+        align-items: center;
+        justify-content: center;
+        margin-top: 8px;
+      }
+      .social {
+        width: 33px;
+        height: 33px;
+        display: grid;
+        place-items: center;
+        border: 0;
+        border-radius: 50%;
+        background: #edf7fb;
+        color: #61b7e6;
+        cursor: pointer;
+      }
+      .social svg {
+        width: 21px;
+        height: 21px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .telegram svg {
+        fill: #61b7e6;
+        stroke: none;
+      }
+      .mail {
+        color: #f0c414;
+        background: #fff7dc;
+      }
+      .mail svg {
+        width: 20px;
+        height: 20px;
+      }
+      .link {
+        color: #36b3c5;
+        background: #eafafa;
+      }
+
+      footer {
+        height: 126px;
+        padding-top: 9px;
+      }
+      .copyright {
+        height: 20px;
+        color: #b0b0b0;
+        font-size: 9.5px;
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .action {
+        width: 100%;
+        height: 41px;
+        border: 0;
+        border-radius: 5px;
+        color: #fff;
+        font-size: 12.5px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .action.primary {
+        background: #11aaa7;
+      }
+      .action.secondary {
+        background: #13aeb1;
+      }
+
+      @media (max-width: 700px) {
+        body {
+          background: #fff;
+        }
+
+        .ticket-shell {
+          width: 100%;
+          height: auto;
+          min-height: 100vh;
+          padding: 12px 14px 20px;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        .topbar {
+          height: auto;
+          flex-wrap: wrap;
+          align-items: center;
+          row-gap: 6px;
+          padding: 0 0 10px;
+        }
+        .phone {
+          flex-direction: column;
+          align-items: flex-end;
+          gap: 1px;
+          margin-left: auto;
+          padding-top: 0;
+        }
+        .phone b {
+          font-size: 14px;
+        }
+
+        .ticket-layout {
+          height: auto;
+          grid-template-columns: 1fr;
+          gap: 12px;
+          margin-top: 12px;
+        }
+        .ticket-card {
+          height: auto;
+          padding: 12px 12px 14px;
+        }
+
+        .ticket-meta {
+          height: auto;
+          flex-wrap: wrap;
+          row-gap: 6px;
+        }
+        .ticket-meta .route-label {
+          margin-left: 0;
+        }
+
+        .journey {
+          height: auto;
+          grid-template-columns: auto minmax(48px, 1fr) auto;
+          margin-top: 12px;
+        }
+        .arrival {
+          padding-left: 8px;
+        }
+
+        .wagon-row {
+          height: auto;
+          flex-wrap: wrap;
+          gap: 6px 16px;
+          padding: 10px 0;
+        }
+        .passenger {
+          height: auto;
+          padding: 12px 0;
+        }
+        .price-row {
+          flex-wrap: wrap;
+          margin-top: 0;
+        }
+
+        .ticket-side {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+        }
+        .status-ok {
+          height: 120px;
+        }
+        .check-icon {
+          width: 56px;
+          height: 56px;
+        }
+        .qr-wrap {
+          padding-top: 0;
+        }
+        .qr-wrap img {
+          width: 120px;
+          height: 120px;
+        }
+        .socials {
+          margin-top: 0;
+          gap: 12px;
+        }
+        .social {
+          width: 42px;
+          height: 42px;
+        }
+
+        footer {
+          height: auto;
+          padding-top: 12px;
+        }
+        .copyright {
+          height: auto;
+          margin-bottom: 10px;
+          font-size: 10px;
+        }
+        .action {
+          height: 46px;
+          font-size: 14px;
+        }
+      }
+
+      @media (max-width: 360px) {
+        .ticket-shell {
+          padding: 10px 10px 16px;
+        }
+        .ticket-card {
+          padding: 10px;
+        }
+        .station strong {
+          font-size: 16px;
+        }
+        .station b {
+          font-size: 14.5px;
+          line-height: 17px;
+        }
+        .station small {
+          font-size: 10px;
+        }
+        .wagon-row {
+          font-size: 13px;
+        }
+        .passenger strong {
+          font-size: 13.5px;
+        }
+      }
+    </style>
   </head>
   <body>
     <main class="ticket-shell">
       <header class="topbar">
         <div class="brand">
           <div class="brand-mark" aria-hidden="true">
-            <img src="./favicon.png?v=3" alt="" />
+            <img
+              src="data:image/png;base64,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"
+              alt=""
+            />
           </div>
           <div class="brand-copy">
             <strong>O‘ZBEKISTON TEMIR YO‘LLARI</strong>
@@ -29,14 +597,14 @@
         <section class="ticket-card">
           <div class="ticket-meta">
             <span class="train-label">КУПЕ</span>
-            <span>085ФА</span>
+            <span>080ФА</span>
             <span class="route-label">ТАШКЕНТ ЮЖНЫЙ <i>→</i> САМАРКАНД </span>
           </div>
 
           <div class="journey">
             <div class="station departure">
-              <small>21 DEK, DUSH</small>
-              <strong>08:20</strong>
+              <small>20 DEK, YAK</small>
+              <strong>21:12</strong>
               <b>ТАШКЕНТ<br />ЮЖНЫЙ</b>
             </div>
 
@@ -44,7 +612,7 @@
               <span class="dot left"></span>
               <span class="dot right"></span>
               <div class="track">
-                <span class="time-start">04:03</span>
+                <span class="time-start">03:55</span>
                 <span class="track-line"></span>
                 <span class="arrow">➜</span>
               </div>
@@ -52,7 +620,7 @@
 
             <div class="station arrival">
               <small>21 DEK, DUSH</small>
-              <strong>12:23</strong>
+              <strong>01:07</strong>
               <b>САМАРКАНД</b>
             </div>
           </div>
@@ -94,9 +662,16 @@
                 stroke-linejoin="round"
               />
             </svg>
+            <span class="status-label">Chipta amal qiladi</span>
           </div>
           <div class="qr-wrap">
-            <img id="qr" src="./qr.png" width="88" height="88" alt="QR code" />
+            <img
+              id="qr"
+              src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEAAQMAAABmvDolAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAGUExURQAAAP///6XZn90AAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHOSURBVGje7Zg9coUwDITFUFByBI7io8HROApHoKTwWNmVbMjk5aeO9TyvyOCvyY60Wkv0j/MGogFiZ1S9ZLrmcz4XPZbdv66RAOqRx4xrmc5ZHUj8uvUEFJEhUwcQuJ8PEQBQYo0KqFIoWVTjAigYIqf8JFT3gDeOuSIq5hQX6qWz/jvgNphH9AX8AX2xfOuTvQP3ufzjrPDJz2MxClCGYkJZvaAxeBJLBvUSCMCvDJoFc9PiQZWJwB0POgCohP3vU50HTuy4vQsmAiBeDjIyDRqJnCRpT1szkBgAjBII+8KEEvdJjkWpjYOxGQDAvRa7d5NUjwc2NTsC2BUDyqHK4AWxC+2h1oPFpAjAoAxK/jqgUIv1RYtJQQCxcWFx0WNSGxjSKioGAKNUfzZ745yQCXGxGkQ3AHXgXGwGwcfgkawxVo0EoC8KZZqqQ9RdUNokFMCC4VgkofWVxNpJW30URwH8ZMYkpgNbmjE230J1AdggRFdkyPCsQJOvByIBLlPbBXFLYmsSWwVFAtpOjO8k90nviy+74iCALUkeoSwlSX+A1YOnQY5FFMSqWyjA+wL+8CwHANh2MBTQfNL/mNkX5pMv86Jv4PfzBvoBVD8AuwUM1YP/nPIAAAAASUVORK5CYII="
+              width="88"
+              height="88"
+              alt="QR code"
+            />
             <span>ULANISH</span>
           </div>
 
@@ -133,6 +708,22 @@
         </div>
       </footer>
     </main>
-    <script src="./script.js"></script>
+    <script>
+      document.querySelectorAll(".action").forEach((button) => {
+        button.addEventListener("click", () => {
+          button.blur();
+        });
+      });
+
+      const closeButton = document.querySelector(".action.secondary");
+      if (closeButton) {
+        closeButton.addEventListener("click", () => {
+          window.close();
+          setTimeout(() => {
+            window.location.replace("about:blank");
+          }, 150);
+        });
+      }
+    </script>
   </body>
 </html>
